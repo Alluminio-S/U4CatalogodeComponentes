@@ -1,0 +1,15 @@
+[2025-05-22 10:00:00]
+Description: Initialize guidelines and chat log.
+Prompt: use .guidelines for all requests
+
+[2025-05-22 10:05:00]
+Description: Create a Material 3 Component Catalog app with navigation.
+Prompt: Actúa como un desarrollador Android experto en Kotlin y Jetpack Compose, con enfoque en diseño visual (como estudiante de animación digital que cuida la estética y la experiencia de usuario). Ayúdame a construir una aplicación Android tipo catálogo interactivo de componentes Material 3 con navegación entre pantallas. (Full requirements provided in the message).
+
+[2025-05-22 10:10:00]
+Description: Fix compilation errors in the project.
+Prompt: Can you please correct all the errors
+
+[2025-05-22 10:15:00]
+Description: Apply a dark turquoise color theme to the app.
+Prompt: Fine, now can you make the app have a likeable dark turquoise color theme
